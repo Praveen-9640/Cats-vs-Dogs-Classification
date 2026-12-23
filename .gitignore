@@ -1,0 +1,32 @@
+# Python
+venv/
+backend/venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Datasets & temporary artifacts
+data/
+PetImages/
+*.zip
+
+# Model binaries: ignore arbitrary files, but include the two production models
+backend/model/*.keras
+backend/model/*.onnx
+backend/model/*.h5
+!backend/model/cats_vs_dogs_mobilenetv2.keras
+!backend/model/cats_vs_dogs_mobilenetv2.onnx
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+.env
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
